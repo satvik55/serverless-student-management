@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Students | Ethars</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  background:linear-gradient(135deg,#0f2027,#203a43);
+  font-family:Poppins,sans-serif;
+  color:white;
+}
+
+/* Back Button */
+.back-wrapper {
+  margin: 20px 0;
+}
+
+.back-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.back-btn:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+.container{
+  max-width:1100px;
+  margin:60px auto;
+  padding:30px;
+}
+
+.student{
+  background:rgba(255,255,255,0.08);
+  padding:20px;
+  margin-bottom:15px;
+  border-radius:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Student Directory</h1>
+
+  <!-- Back to Dashboard Button -->
+  <div class="back-wrapper">
+    <a href="index.html" class="back-btn">← Back to Dashboard</a>
+  </div>
+
+  <button id="getstudents">Load Students</button>
+  <div id="studentTable"></div>
+</div>
+
+<script src="scripts.js"></script>
+</body>
+</html>
